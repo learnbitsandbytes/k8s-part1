@@ -2,7 +2,15 @@
   "permissions": {
     "allow": [
       "Bash(latex --version)",
-      "Bash(/Users/ravinsingh/poc/k8s-test/.venv/bin/manim --version)"
+      "Bash(/Users/ravinsingh/poc/k8s-test/.venv/bin/manim --version)",
+      "Bash(brew install *)",
+      "Bash(ffmpeg -version)",
+      "Bash(.venv/bin/python -m manim render -ql main.py CreateCircle)",
+      "Bash(ffprobe -v error -show_entries stream=index,codec_type,codec_name -of default=noprint_wrappers=1 media/videos/main/480p15/CreateCircle.mp4)",
+      "Bash(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 audio.wav)",
+      "Bash(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 media/videos/main/480p15/CreateCircle.mp4)",
+      "Bash(.venv/bin/python -m manim render -qh --disable_caching main.py CreateCircle)",
+      "Bash(ffprobe -v error -show_entries format=duration:stream=codec_type -of default=noprint_wrappers=1 media/videos/main/1080p60/CreateCircle.mp4)"
     ]
   }
 }

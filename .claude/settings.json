@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(latex --version)"
+      "Bash(latex --version)",
+      "Bash(/Users/ravinsingh/poc/k8s-test/.venv/bin/manim --version)"
     ]
   }
 }
